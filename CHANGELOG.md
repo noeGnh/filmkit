@@ -1,3 +1,8 @@
+## 0.8.0
+
+* Requires Flutter 3.50 (Dart 3.14): the editor imports `package:material_ui` instead of `package:flutter/material.dart`. Apps using a `material_ui` `MaterialApp` get the right `MaterialLocalizations` in the editor.
+* Example and CI on Flutter 3.50.1, Android builds on Gradle 9.5.0, AGP 9.3.1 and Kotlin 2.4.20.
+
 ## 0.7.1
 
 * Example: picks with [filmkit_picker](https://pub.dev/packages/filmkit_picker) instead of insta_assets_picker. The app no longer needs the workarounds for insta_assets_crop (a raised `compileSdk`, CocoaPods on iOS). The README points to filmkit_picker.
