@@ -4,7 +4,7 @@ import 'dart:ui' as ui;
 
 import 'package:filmkit/filmkit.dart';
 import 'package:filmkit_picker/filmkit_picker.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'sample_looks.dart';
 import 'sample_videos.dart';

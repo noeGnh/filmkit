@@ -1,6 +1,6 @@
 import 'package:filmkit/filmkit.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Counts its states, to check that toggling the filter keeps the child's state.
 class _Counter extends StatefulWidget {

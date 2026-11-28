@@ -1,6 +1,6 @@
 import 'dart:ui' as ui;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A strip of video thumbnails with start and end handles, and the playback position.
 class TrimBar extends StatelessWidget {
