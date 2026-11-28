@@ -2,9 +2,9 @@ import 'dart:io';
 
 import 'package:filmkit/filmkit.dart';
 import 'package:filmkit_example/sample_videos.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'pixels.dart';
 
